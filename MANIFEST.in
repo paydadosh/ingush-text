@@ -1,0 +1,5 @@
+include LICENSE README.md CHANGELOG.md CITATION.cff
+recursive-include tests/fixtures *.json
+# Reference pairs with the PaydaDosh site are private (dictionary and corpus
+# fragments without an open license): never ship them.
+prune tests/data

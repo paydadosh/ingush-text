@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ingush-text"
+version = "0.1.0"
+description = "Text normalization, palochka repair, tokenization, alphabet utilities, transliteration, and vigesimal numerals for Ingush (inh)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    {name = "Yunus Akhilgov"},
+]
+keywords = [
+    "ingush",
+    "inh",
+    "nakh",
+    "caucasian-languages",
+    "low-resource-languages",
+    "palochka",
+    "normalization",
+    "transliteration",
+    "nlp",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Linguistic",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://paydadosh.ru"
+Repository = "https://github.com/paydadosh/ingush-text"
+Issues = "https://github.com/paydadosh/ingush-text/issues"
+Documentation = "https://github.com/paydadosh/ingush-text#readme"
+Changelog = "https://github.com/paydadosh/ingush-text/blob/main/CHANGELOG.md"
+"Author ORCID" = "https://orcid.org/0009-0008-3127-094X"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ingush_text = ["py.typed", "data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

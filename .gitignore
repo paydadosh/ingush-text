@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+*.whl
+*.tar.gz
+
+# Private reference pairs (fragments of dictionary definitions and corpus texts,
+# no open license): keep them out of the public repository and of any release.
+tests/data/

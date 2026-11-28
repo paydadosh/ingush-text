@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "ingush-text: text normalization, palochka repair, alphabet utilities, transliteration, and numerals for Ingush"
+version: "0.1.0"
+authors:
+  - family-names: "Akhilgov"
+    given-names: "Yunus"
+    affiliation: "PaydaDosh"
+    orcid: "https://orcid.org/0009-0008-3127-094X"
+    website: "https://paydadosh.ru"
+license: MIT
+url: "https://paydadosh.ru"
+repository-code: "https://github.com/paydadosh/ingush-text"
+abstract: >-
+  Zero-dependency Python library (Python 3.11+) for Ingush (inh, ISO 639-3) text processing:
+  Cyrillic palochka (U+04C0 / U+04CF) normalization and OCR repair, Latin homoglyph
+  folding, stress and brevity mark handling without damaging й/ё, palochka-safe
+  tokenization, 46-letter Ingush alphabet encoding, collation, syllable counting,
+  pattern masks, Cyrillic-to-Latin transliteration (1934 historical alphabet and
+  ASCII/Nichols schemes), 1929-1938 Latin-to-Cyrillic conversion, and vigesimal
+  Ingush numerals up to 10^21 - 1.
+keywords:
+  - Ingush
+  - inh
+  - palochka
+  - text normalization
+  - transliteration
+  - vigesimal numerals
+  - low-resource languages
+  - Nakh languages
+  - Caucasian languages
