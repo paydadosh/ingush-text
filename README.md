@@ -1,5 +1,7 @@
 # ingush-text
 
+[![PyPI](https://img.shields.io/pypi/v/ingush-text.svg)](https://pypi.org/project/ingush-text/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24642611.svg)](https://doi.org/10.5281/zenodo.24642611)
+
 Zero-dependency Python library for **Ingush** (ГӀалгӀай мотт, ISO 639-3 `inh`) text processing,
 extracted from [PaydaDosh](https://paydadosh.ru).
 
@@ -173,7 +175,9 @@ the site (`tests/fixtures/`), not against the whole database.
 See [CITATION.cff](https://github.com/paydadosh/ingush-text/blob/main/CITATION.cff), or:
 
 > Akhilgov, Y. (2026). *ingush-text: text normalization, palochka repair, alphabet utilities,
-> transliteration, and numerals for Ingush* (version 0.1.0). https://github.com/paydadosh/ingush-text
+> transliteration, and numerals for Ingush* (version 0.1.0). Zenodo. https://doi.org/10.5281/zenodo.24642612
+
+The concept DOI [10.5281/zenodo.24642611](https://doi.org/10.5281/zenodo.24642611) always resolves to the latest version.
 
 ## Contact & related projects
 

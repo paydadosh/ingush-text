@@ -4,6 +4,7 @@ type: software
 title: "ingush-text: text normalization, palochka repair, alphabet utilities, transliteration, and numerals for Ingush"
 version: "0.1.0"
 date-released: "2026-11-29"
+doi: "10.5281/zenodo.24642611"
 authors:
   - family-names: "Akhilgov"
     given-names: "Yunus"
