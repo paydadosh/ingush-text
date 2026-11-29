@@ -2,7 +2,7 @@
 
 All notable changes to `ingush-text` are documented in this file.
 
-## [0.1.0] - unreleased
+## [0.1.0] - 2026-11-29
 
 Initial public release extracted from [PaydaDosh](https://paydadosh.ru). Zero runtime dependencies, Python >= 3.11.
 

@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "ingush-text: text normalization, palochka repair, alphabet utilities, transliteration, and numerals for Ingush"
 version: "0.1.0"
+date-released: "2026-11-29"
 authors:
   - family-names: "Akhilgov"
     given-names: "Yunus"
